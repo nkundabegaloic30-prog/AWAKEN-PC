@@ -4,6 +4,11 @@
 
 AWAKEN PC is a standalone, offline-first Windows desktop calisthenics training application built with Electron, React, TypeScript, Tailwind CSS, SQLite (`sql.js`), Recharts, and MediaPipe Pose Landmarker (**AWAKEN VISION**).
 
+## Download for Windows (64-bit)
+- **Windows Installer**: [Download AWAKEN-PC-Setup.exe](https://github.com/nkundabegaloic30-prog/AWAKEN-PC/releases/latest/download/AWAKEN-PC-Setup.exe)
+- **Portable Executable**: [Download AWAKEN-PC-Portable.exe](https://github.com/nkundabegaloic30-prog/AWAKEN-PC/releases/latest/download/AWAKEN-PC-Portable.exe)
+- **All Releases**: [GitHub Releases](https://github.com/nkundabegaloic30-prog/AWAKEN-PC/releases)
+
 ## Features
 - **Four Interactive Skill Trees**: Push, Pull, Core, and Legs with prerequisite unlocking, pan/zoom canvas, attempt logging, session tracking, and mastery progression.
 - **Exercise Library**: Curated calisthenics database with custom SVG movement illustrations, technique cues, common mistakes, variations, safety guidance, and favorites.
