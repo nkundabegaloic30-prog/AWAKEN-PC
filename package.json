@@ -1,0 +1,82 @@
+{
+  "name": "awaken-pc",
+  "version": "1.0.0",
+  "description": "AWAKEN PC — Build Strength. Master Movement. Awaken Your Potential.",
+  "main": "dist-electron/main.js",
+  "author": "AWAKEN Training Systems",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "build:web": "vite build",
+    "build": "npm run build:web && npm run build:electron",
+    "start": "npm run build:electron && electron .",
+    "test": "vitest run",
+    "dist:win": "npm run build && electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.awaken.pc",
+    "productName": "AWAKEN PC",
+    "copyright": "Copyright © 2026 AWAKEN Training Systems",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "node_modules/sql.js/dist/sql-wasm.wasm"
+    ],
+    "extraResources": [
+      {
+        "from": "build/icon.png",
+        "to": "icon.png"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "build/icon.png",
+      "artifactName": "AWAKEN-PC-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "AWAKEN PC",
+      "artifactName": "AWAKEN-PC-Setup.exe"
+    },
+    "portable": {
+      "artifactName": "AWAKEN-PC-Portable.exe"
+    }
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.34",
+    "lucide-react": "^1.47.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "recharts": "^3.8.1",
+    "sql.js": "^1.14.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/sql.js": "^1.4.9",
+    "@vitejs/plugin-react": "^6.0.1",
+    "electron": "^41.2.1",
+    "electron-builder": "^26.8.1",
+    "tailwindcss": "^4.2.2",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.2"
+  }
+}

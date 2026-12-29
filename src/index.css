@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #090B0F;
+    --bg-secondary: #11151C;
+    --bg-card: #171D26;
+    --accent-primary: #B7F34A;
+    --accent-secondary: #75D6A0;
+    --text-main: #F4F6F8;
+    --text-muted: #87909D;
+    --border-color: #252D38;
+    --color-warning: #E8B65C;
+    --color-error: #E36D6D;
+  }
+
+  html.light {
+    --bg-main: #F3F5F8;
+    --bg-secondary: #FFFFFF;
+    --bg-card: #FFFFFF;
+    --text-main: #11151C;
+    --text-muted: #5A6472;
+    --border-color: #DCE1E8;
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+    user-select: none;
+  }
+
+  input, textarea, select {
+    user-select: text;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #252D38;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #364152;
+}
+
+.awaken-glow {
+  box-shadow: 0 0 20px rgba(183, 243, 74, 0.16);
+}
+
+.awaken-glow-strong {
+  box-shadow: 0 0 28px rgba(183, 243, 74, 0.28);
+}
+
+.no-animations * {
+  transition-duration: 0.001ms !important;
+  animation-duration: 0.001ms !important;
+}
